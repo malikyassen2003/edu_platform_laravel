@@ -1,0 +1,29 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Custom Styles
+$purple: #6B46C1;
+$dark-blue: #2D3748;
+
+.bg-purple { background-color: $purple; }
+.btn-purple { background-color: $purple; color: white; border: none; }
+.btn-purple:hover { background-color: darken($purple, 10%); }
+
+.bg-dark-blue { background-color: $dark-blue; }
+.btn-dark-blue { background-color: $dark-blue; color: white; border: none; }
+.btn-dark-blue:hover { background-color: darken($dark-blue, 10%); }
+
+.btn-outline-primary {
+    border-color: $purple;
+    color: $purple;
+}
+.btn-outline-primary:hover {
+    background-color: $purple;
+    color: white;
+}
